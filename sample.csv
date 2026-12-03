@@ -1,0 +1,4 @@
+sku,date,units_sold,on_hand,lead_days
+SKU1,2026-01-01,10,15,3
+SKU1,2026-01-02,14,15,3
+SKU2,2026-01-01,2,30,4
